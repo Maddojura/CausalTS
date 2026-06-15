@@ -1,47 +1,17 @@
-```gitignore
-# Python
+# Byte-compiled / cache
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-*.egg
 
-# Виртуальное окружение
+# Virtual environments
 venv/
-env/
-ENV/
-.venv
+.venv/
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+# Streamlit
+.streamlit/secrets.toml
+
+# User config
+config/user_config.json
 
 # OS
 .DS_Store
 Thumbs.db
-
-# Данные и экспорт (не коммитим большие файлы)
-data/raw/
-data/processed/
-exports/
-*.csv
-!data/example.csv
-
-# Streamlit кэш
-.streamlit/
